@@ -1,0 +1,843 @@
+{
+  "attending_schools": {
+    "school-north": [
+      "documentary",
+      "drama"
+    ],
+    "school-south": [
+      "documentary",
+      "animation"
+    ],
+    "school-east": [
+      "science"
+    ],
+    "school-west": [
+      "science",
+      "archives"
+    ]
+  },
+  "required_genres": [
+    "animation",
+    "archives",
+    "documentary",
+    "drama",
+    "science"
+  ],
+  "block_minutes": 120,
+  "turnover_minutes": 5,
+  "results": [
+    {
+      "scenario": "baseline-before-unsubscribe",
+      "eligible_pool": [
+        "reel-drama-short",
+        "reel-anim-short",
+        "reel-sci-short",
+        "reel-archive-short",
+        "reel-doc-feature",
+        "reel-doc-short-a",
+        "reel-doc-short-b"
+      ],
+      "gate_exclusions": {
+        "device-unavailable": 1
+      },
+      "skips": {
+        "popular_features_first": [
+          {
+            "id": "reel-anim-short",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 134
+          },
+          {
+            "id": "reel-sci-short",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 132
+          },
+          {
+            "id": "reel-archive-short",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 136
+          },
+          {
+            "id": "reel-doc-short-b",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 142
+          }
+        ],
+        "small_school_shorts_guarded": [
+          {
+            "id": "reel-doc-feature",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 193
+          }
+        ]
+      },
+      "arrangements": {
+        "popular_features_first": {
+          "titles": [
+            "reel-doc-feature",
+            "reel-doc-short-a",
+            "reel-drama-short"
+          ],
+          "schedule": [
+            {
+              "id": "reel-doc-feature",
+              "start_minute": 0,
+              "end_minute": 75
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 80,
+              "end_minute": 97
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 102,
+              "end_minute": 117
+            }
+          ],
+          "running_minutes": 117,
+          "spare_minutes": 3,
+          "genres_covered": [
+            "documentary",
+            "drama"
+          ],
+          "missing_required_genres": [
+            "animation",
+            "archives",
+            "science"
+          ],
+          "satisfied_point_votes": 154,
+          "all_commitments_met": false
+        },
+        "small_school_shorts_guarded": {
+          "titles": [
+            "reel-sci-short",
+            "reel-anim-short",
+            "reel-archive-short",
+            "reel-drama-short",
+            "reel-doc-short-a",
+            "reel-doc-short-b"
+          ],
+          "schedule": [
+            {
+              "id": "reel-sci-short",
+              "start_minute": 0,
+              "end_minute": 10
+            },
+            {
+              "id": "reel-anim-short",
+              "start_minute": 15,
+              "end_minute": 27
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 32,
+              "end_minute": 46
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 51,
+              "end_minute": 66
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 71,
+              "end_minute": 88
+            },
+            {
+              "id": "reel-doc-short-b",
+              "start_minute": 93,
+              "end_minute": 113
+            }
+          ],
+          "running_minutes": 113,
+          "spare_minutes": 7,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama",
+            "science"
+          ],
+          "missing_required_genres": [],
+          "satisfied_point_votes": 124,
+          "all_commitments_met": true
+        }
+      },
+      "joint_decision": {
+        "status": "schedule-mobile-screening",
+        "reason": "",
+        "recommended_arrangement": "small_school_shorts_guarded",
+        "recommended_program": {
+          "titles": [
+            "reel-sci-short",
+            "reel-anim-short",
+            "reel-archive-short",
+            "reel-drama-short",
+            "reel-doc-short-a",
+            "reel-doc-short-b"
+          ],
+          "schedule": [
+            {
+              "id": "reel-sci-short",
+              "start_minute": 0,
+              "end_minute": 10
+            },
+            {
+              "id": "reel-anim-short",
+              "start_minute": 15,
+              "end_minute": 27
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 32,
+              "end_minute": 46
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 51,
+              "end_minute": 66
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 71,
+              "end_minute": 88
+            },
+            {
+              "id": "reel-doc-short-b",
+              "start_minute": 93,
+              "end_minute": 113
+            }
+          ],
+          "running_minutes": 113,
+          "spare_minutes": 7,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama",
+            "science"
+          ],
+          "missing_required_genres": [],
+          "satisfied_point_votes": 124,
+          "all_commitments_met": true
+        }
+      },
+      "native_engine_receipt": {
+        "status": "schedule-mobile-screening",
+        "items": [
+          "reel-drama-short",
+          "reel-anim-short",
+          "reel-sci-short",
+          "reel-archive-short",
+          "reel-doc-short-a",
+          "reel-doc-short-b"
+        ]
+      }
+    },
+    {
+      "scenario": "roomier-block-both-valid-votes-decide",
+      "block_minutes": 180,
+      "eligible_pool": [
+        "reel-drama-short",
+        "reel-anim-short",
+        "reel-sci-short",
+        "reel-archive-short",
+        "reel-doc-feature",
+        "reel-doc-short-a",
+        "reel-doc-short-b"
+      ],
+      "gate_exclusions": {
+        "device-unavailable": 1
+      },
+      "skips": {
+        "popular_features_first": [
+          {
+            "id": "reel-doc-short-b",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 193
+          }
+        ],
+        "small_school_shorts_guarded": [
+          {
+            "id": "reel-doc-feature",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 193
+          }
+        ]
+      },
+      "arrangements": {
+        "popular_features_first": {
+          "titles": [
+            "reel-doc-feature",
+            "reel-doc-short-a",
+            "reel-drama-short",
+            "reel-anim-short",
+            "reel-sci-short",
+            "reel-archive-short"
+          ],
+          "schedule": [
+            {
+              "id": "reel-doc-feature",
+              "start_minute": 0,
+              "end_minute": 75
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 80,
+              "end_minute": 97
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 102,
+              "end_minute": 117
+            },
+            {
+              "id": "reel-anim-short",
+              "start_minute": 122,
+              "end_minute": 134
+            },
+            {
+              "id": "reel-sci-short",
+              "start_minute": 139,
+              "end_minute": 149
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 154,
+              "end_minute": 168
+            }
+          ],
+          "running_minutes": 168,
+          "spare_minutes": 12,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama",
+            "science"
+          ],
+          "missing_required_genres": [],
+          "satisfied_point_votes": 214,
+          "all_commitments_met": true
+        },
+        "small_school_shorts_guarded": {
+          "titles": [
+            "reel-sci-short",
+            "reel-anim-short",
+            "reel-archive-short",
+            "reel-drama-short",
+            "reel-doc-short-a",
+            "reel-doc-short-b"
+          ],
+          "schedule": [
+            {
+              "id": "reel-sci-short",
+              "start_minute": 0,
+              "end_minute": 10
+            },
+            {
+              "id": "reel-anim-short",
+              "start_minute": 15,
+              "end_minute": 27
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 32,
+              "end_minute": 46
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 51,
+              "end_minute": 66
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 71,
+              "end_minute": 88
+            },
+            {
+              "id": "reel-doc-short-b",
+              "start_minute": 93,
+              "end_minute": 113
+            }
+          ],
+          "running_minutes": 113,
+          "spare_minutes": 67,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama",
+            "science"
+          ],
+          "missing_required_genres": [],
+          "satisfied_point_votes": 124,
+          "all_commitments_met": true
+        }
+      },
+      "joint_decision": {
+        "status": "schedule-mobile-screening",
+        "reason": "",
+        "recommended_arrangement": "popular_features_first",
+        "recommended_program": {
+          "titles": [
+            "reel-doc-feature",
+            "reel-doc-short-a",
+            "reel-drama-short",
+            "reel-anim-short",
+            "reel-sci-short",
+            "reel-archive-short"
+          ],
+          "schedule": [
+            {
+              "id": "reel-doc-feature",
+              "start_minute": 0,
+              "end_minute": 75
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 80,
+              "end_minute": 97
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 102,
+              "end_minute": 117
+            },
+            {
+              "id": "reel-anim-short",
+              "start_minute": 122,
+              "end_minute": 134
+            },
+            {
+              "id": "reel-sci-short",
+              "start_minute": 139,
+              "end_minute": 149
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 154,
+              "end_minute": 168
+            }
+          ],
+          "running_minutes": 168,
+          "spare_minutes": 12,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama",
+            "science"
+          ],
+          "missing_required_genres": [],
+          "satisfied_point_votes": 214,
+          "all_commitments_met": true
+        }
+      }
+    },
+    {
+      "scenario": "late-unsubscribe-before-issuance",
+      "event": {
+        "school": "school-south",
+        "recorded_at": 11700,
+        "effective": 11800,
+        "withdraw_id": "reel-doc-feature",
+        "comment": "签发前收到的迟到退订：该热门长片与其 96 张点片票不再进入联映候选"
+      },
+      "published_cursor": 2,
+      "withdrawn_print_still_in_pool": false,
+      "eligible_pool": [
+        "reel-drama-short",
+        "reel-anim-short",
+        "reel-sci-short",
+        "reel-archive-short",
+        "reel-doc-short-a",
+        "reel-doc-short-b"
+      ],
+      "gate_exclusions": {
+        "device-unavailable": 1
+      },
+      "skips": {
+        "popular_features_first": [],
+        "small_school_shorts_guarded": []
+      },
+      "arrangements": {
+        "popular_features_first": {
+          "titles": [
+            "reel-doc-short-a",
+            "reel-drama-short",
+            "reel-anim-short",
+            "reel-sci-short",
+            "reel-archive-short",
+            "reel-doc-short-b"
+          ],
+          "schedule": [
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 0,
+              "end_minute": 17
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 22,
+              "end_minute": 37
+            },
+            {
+              "id": "reel-anim-short",
+              "start_minute": 42,
+              "end_minute": 54
+            },
+            {
+              "id": "reel-sci-short",
+              "start_minute": 59,
+              "end_minute": 69
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 74,
+              "end_minute": 88
+            },
+            {
+              "id": "reel-doc-short-b",
+              "start_minute": 93,
+              "end_minute": 113
+            }
+          ],
+          "running_minutes": 113,
+          "spare_minutes": 7,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama",
+            "science"
+          ],
+          "missing_required_genres": [],
+          "satisfied_point_votes": 124,
+          "all_commitments_met": true
+        },
+        "small_school_shorts_guarded": {
+          "titles": [
+            "reel-sci-short",
+            "reel-anim-short",
+            "reel-archive-short",
+            "reel-drama-short",
+            "reel-doc-short-a",
+            "reel-doc-short-b"
+          ],
+          "schedule": [
+            {
+              "id": "reel-sci-short",
+              "start_minute": 0,
+              "end_minute": 10
+            },
+            {
+              "id": "reel-anim-short",
+              "start_minute": 15,
+              "end_minute": 27
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 32,
+              "end_minute": 46
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 51,
+              "end_minute": 66
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 71,
+              "end_minute": 88
+            },
+            {
+              "id": "reel-doc-short-b",
+              "start_minute": 93,
+              "end_minute": 113
+            }
+          ],
+          "running_minutes": 113,
+          "spare_minutes": 7,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama",
+            "science"
+          ],
+          "missing_required_genres": [],
+          "satisfied_point_votes": 124,
+          "all_commitments_met": true
+        }
+      },
+      "joint_decision": {
+        "status": "schedule-mobile-screening",
+        "reason": "",
+        "recommended_arrangement": "small_school_shorts_guarded",
+        "recommended_program": {
+          "titles": [
+            "reel-sci-short",
+            "reel-anim-short",
+            "reel-archive-short",
+            "reel-drama-short",
+            "reel-doc-short-a",
+            "reel-doc-short-b"
+          ],
+          "schedule": [
+            {
+              "id": "reel-sci-short",
+              "start_minute": 0,
+              "end_minute": 10
+            },
+            {
+              "id": "reel-anim-short",
+              "start_minute": 15,
+              "end_minute": 27
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 32,
+              "end_minute": 46
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 51,
+              "end_minute": 66
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 71,
+              "end_minute": 88
+            },
+            {
+              "id": "reel-doc-short-b",
+              "start_minute": 93,
+              "end_minute": 113
+            }
+          ],
+          "running_minutes": 113,
+          "spare_minutes": 7,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama",
+            "science"
+          ],
+          "missing_required_genres": [],
+          "satisfied_point_votes": 124,
+          "all_commitments_met": true
+        }
+      },
+      "native_engine_receipt": {
+        "status": "schedule-mobile-screening",
+        "items": [
+          "reel-drama-short",
+          "reel-anim-short",
+          "reel-sci-short",
+          "reel-archive-short",
+          "reel-doc-short-a",
+          "reel-doc-short-b"
+        ]
+      }
+    },
+    {
+      "scenario": "mandatory-genre-lost-pending-coordination",
+      "event": {
+        "school": "school-west",
+        "recorded_at": 11900,
+        "effective": 11950,
+        "withdraw_id": "reel-sci-short",
+        "comment": "必看题材唯一可排拷贝被退订，联映回执只能待协调"
+      },
+      "published_cursor": 2,
+      "eligible_pool": [
+        "reel-drama-short",
+        "reel-anim-short",
+        "reel-archive-short",
+        "reel-doc-feature",
+        "reel-doc-short-a",
+        "reel-doc-short-b"
+      ],
+      "gate_exclusions": {
+        "device-unavailable": 1
+      },
+      "skips": {
+        "popular_features_first": [
+          {
+            "id": "reel-anim-short",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 134
+          },
+          {
+            "id": "reel-archive-short",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 136
+          },
+          {
+            "id": "reel-doc-short-b",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 142
+          }
+        ],
+        "small_school_shorts_guarded": [
+          {
+            "id": "reel-doc-feature",
+            "reason": "exceeds-block-minutes",
+            "would_end_minute": 178
+          }
+        ]
+      },
+      "arrangements": {
+        "popular_features_first": {
+          "titles": [
+            "reel-doc-feature",
+            "reel-doc-short-a",
+            "reel-drama-short"
+          ],
+          "schedule": [
+            {
+              "id": "reel-doc-feature",
+              "start_minute": 0,
+              "end_minute": 75
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 80,
+              "end_minute": 97
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 102,
+              "end_minute": 117
+            }
+          ],
+          "running_minutes": 117,
+          "spare_minutes": 3,
+          "genres_covered": [
+            "documentary",
+            "drama"
+          ],
+          "missing_required_genres": [
+            "animation",
+            "archives",
+            "science"
+          ],
+          "satisfied_point_votes": 154,
+          "all_commitments_met": false
+        },
+        "small_school_shorts_guarded": {
+          "titles": [
+            "reel-anim-short",
+            "reel-archive-short",
+            "reel-drama-short",
+            "reel-doc-short-a",
+            "reel-doc-short-b"
+          ],
+          "schedule": [
+            {
+              "id": "reel-anim-short",
+              "start_minute": 0,
+              "end_minute": 12
+            },
+            {
+              "id": "reel-archive-short",
+              "start_minute": 17,
+              "end_minute": 31
+            },
+            {
+              "id": "reel-drama-short",
+              "start_minute": 36,
+              "end_minute": 51
+            },
+            {
+              "id": "reel-doc-short-a",
+              "start_minute": 56,
+              "end_minute": 73
+            },
+            {
+              "id": "reel-doc-short-b",
+              "start_minute": 78,
+              "end_minute": 98
+            }
+          ],
+          "running_minutes": 98,
+          "spare_minutes": 22,
+          "genres_covered": [
+            "animation",
+            "archives",
+            "documentary",
+            "drama"
+          ],
+          "missing_required_genres": [
+            "science"
+          ],
+          "satisfied_point_votes": 104,
+          "all_commitments_met": false
+        }
+      },
+      "joint_decision": {
+        "status": "manual-review",
+        "reason": "required-genre-uncovered",
+        "recommended_arrangement": null
+      },
+      "native_engine_receipt": {
+        "status": "schedule-mobile-screening",
+        "items": [
+          "reel-drama-short",
+          "reel-anim-short",
+          "reel-archive-short",
+          "reel-doc-short-a",
+          "reel-doc-short-b"
+        ]
+      }
+    },
+    {
+      "scenario": "withdrawal-event-beyond-boundary-quarantined",
+      "event": {
+        "school": "school-south",
+        "recorded_at": 11830,
+        "effective": 11800,
+        "withdraw_id": "reel-doc-feature",
+        "comment": "签发前收到的迟到退订：该热门长片与其 96 张点片票不再进入联映候选"
+      },
+      "published_cursor": 2,
+      "quarantine": {
+        "total": 1,
+        "reasons": {
+          "event beyond publication boundary": 1
+        }
+      },
+      "print_retained": true,
+      "release_issues": [
+        "reel-doc-feature: event beyond publication boundary"
+      ],
+      "eligible_pool": [
+        "reel-drama-short",
+        "reel-anim-short",
+        "reel-sci-short",
+        "reel-archive-short",
+        "reel-doc-feature",
+        "reel-doc-short-a",
+        "reel-doc-short-b"
+      ]
+    },
+    {
+      "scenario": "partial-authorization-excluded-from-joint-program",
+      "restricted_print": "reel-drama-feature-partial",
+      "visible_to_joint_desk": false,
+      "visible_to_authorized_school_desk": true,
+      "joint_desk_eligible_pool": [
+        "reel-drama-short",
+        "reel-anim-short",
+        "reel-sci-short",
+        "reel-archive-short",
+        "reel-doc-feature",
+        "reel-doc-short-a",
+        "reel-doc-short-b"
+      ]
+    }
+  ]
+}

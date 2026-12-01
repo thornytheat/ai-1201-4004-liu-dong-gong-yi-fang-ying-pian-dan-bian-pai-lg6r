@@ -1,0 +1,329 @@
+{
+  "_note": "联映场景档案：四校联映、迟到退订、部分授权拷贝与必看题材。点片票数同时写入 meta.point_votes（留痕）与正文重复词（BM25 召回排序信号）。",
+  "actor": "joint-projection-desk",
+  "roles": [],
+  "clock": 12000,
+  "effective": 9600,
+  "request": {
+    "text": "联映 纪实 剧情 动画 科普 档案",
+    "context": {
+      "block_minutes": 120,
+      "turnover_minutes": 5,
+      "classifications": [
+        "all"
+      ],
+      "device": "dcp",
+      "duration": 5400
+    },
+    "limit": 20
+  },
+  "initial": {
+    "records": [
+      {
+        "id": "reel-doc-feature",
+        "label": "Ridge journals feature documentary",
+        "group": "documentary",
+        "text": "documentary documentary documentary documentary documentary documentary documentary documentary documentary documentary",
+        "tags": [
+          "documentary",
+          "纪实"
+        ],
+        "roles": [],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 75,
+          "classification": "all",
+          "license_ref": "OUT-DF",
+          "reel": "DCP-DF01",
+          "devices": [
+            "dcp"
+          ],
+          "point_votes": 96,
+          "genre_tags": [
+            "documentary"
+          ]
+        }
+      },
+      {
+        "id": "reel-doc-short-a",
+        "label": "River neighborhood short documentary",
+        "group": "documentary",
+        "text": "documentary documentary",
+        "tags": [
+          "documentary",
+          "纪实"
+        ],
+        "roles": [],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 17,
+          "classification": "all",
+          "license_ref": "OUT-DS1",
+          "reel": "DCP-DS11",
+          "devices": [
+            "dcp"
+          ],
+          "point_votes": 30,
+          "genre_tags": [
+            "documentary"
+          ]
+        }
+      },
+      {
+        "id": "reel-doc-short-b",
+        "label": "Bridge builders second short documentary",
+        "group": "documentary",
+        "text": "documentary documentary",
+        "tags": [
+          "documentary",
+          "纪实"
+        ],
+        "roles": [],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 20,
+          "classification": "all",
+          "license_ref": "OUT-DS2",
+          "reel": "DCP-DS12",
+          "devices": [
+            "dcp"
+          ],
+          "point_votes": 6,
+          "genre_tags": [
+            "documentary"
+          ]
+        }
+      },
+      {
+        "id": "reel-drama-short",
+        "label": "Lantern yard short drama",
+        "group": "drama",
+        "text": "drama drama drama",
+        "tags": [
+          "drama",
+          "剧情"
+        ],
+        "roles": [],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 15,
+          "classification": "all",
+          "license_ref": "OUT-RD1",
+          "reel": "DCP-RD21",
+          "devices": [
+            "dcp"
+          ],
+          "point_votes": 28,
+          "genre_tags": [
+            "drama"
+          ]
+        }
+      },
+      {
+        "id": "reel-anim-short",
+        "label": "Paper kite short animation",
+        "group": "animation",
+        "text": "animation animation",
+        "tags": [
+          "animation",
+          "动画"
+        ],
+        "roles": [],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 12,
+          "classification": "all",
+          "license_ref": "OUT-AN1",
+          "reel": "DCP-AN31",
+          "devices": [
+            "dcp"
+          ],
+          "point_votes": 24,
+          "genre_tags": [
+            "animation"
+          ]
+        }
+      },
+      {
+        "id": "reel-sci-short",
+        "label": "Tide gauge short science",
+        "group": "science",
+        "text": "science",
+        "tags": [
+          "science",
+          "科普"
+        ],
+        "roles": [],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 10,
+          "classification": "all",
+          "license_ref": "OUT-SC1",
+          "reel": "DCP-SC41",
+          "devices": [
+            "dcp"
+          ],
+          "point_votes": 20,
+          "genre_tags": [
+            "science"
+          ]
+        }
+      },
+      {
+        "id": "reel-archive-short",
+        "label": "Old ferry archival short",
+        "group": "archives",
+        "text": "archive",
+        "tags": [
+          "archives",
+          "档案"
+        ],
+        "roles": [],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 14,
+          "classification": "all",
+          "license_ref": "OUT-AR1",
+          "reel": "DCP-AR51",
+          "devices": [
+            "dcp"
+          ],
+          "point_votes": 16,
+          "genre_tags": [
+            "archives"
+          ]
+        }
+      },
+      {
+        "id": "reel-drama-feature-partial",
+        "label": "Harbor lights drama feature restricted print",
+        "group": "drama",
+        "text": "drama drama drama drama drama drama drama drama",
+        "tags": [
+          "drama",
+          "剧情"
+        ],
+        "roles": [
+          "school-north"
+        ],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 70,
+          "classification": "all",
+          "license_ref": "OUT-RDF",
+          "reel": "DCP-RDF9",
+          "devices": [
+            "dcp"
+          ],
+          "point_votes": 64,
+          "genre_tags": [
+            "drama"
+          ]
+        }
+      },
+      {
+        "id": "reel-anim-16mm",
+        "label": "Celluloid birds animation on 16mm",
+        "group": "animation",
+        "text": "animation",
+        "tags": [
+          "animation",
+          "动画"
+        ],
+        "roles": [],
+        "begin": 9600,
+        "until": 21600,
+        "updated": 9950,
+        "meta": {
+          "runtime_minutes": 16,
+          "classification": "all",
+          "license_ref": "OUT-AN2",
+          "reel": "FILM-AN2",
+          "devices": [
+            "16mm"
+          ],
+          "point_votes": 11,
+          "genre_tags": [
+            "animation"
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "from": "纪实",
+        "to": "documentary",
+        "begin": 9000,
+        "until": 15000,
+        "priority": 5
+      },
+      {
+        "from": "剧情",
+        "to": "drama",
+        "begin": 9000,
+        "until": 15000,
+        "priority": 5
+      },
+      {
+        "from": "动画",
+        "to": "animation",
+        "begin": 9000,
+        "until": 15000,
+        "priority": 5
+      },
+      {
+        "from": "科普",
+        "to": "science",
+        "begin": 9000,
+        "until": 15000,
+        "priority": 5
+      },
+      {
+        "from": "档案",
+        "to": "archives",
+        "begin": 9000,
+        "until": 15000,
+        "priority": 5
+      }
+    ],
+    "signals": [],
+    "campaigns": [],
+    "exposures": [],
+    "config": {
+      "ranking": {
+        "group_cap": 6,
+        "minimum_score": 0
+      }
+    }
+  },
+  "late_unsubscribe": {
+    "school": "school-south",
+    "recorded_at": 11700,
+    "effective": 11800,
+    "withdraw_id": "reel-doc-feature",
+    "comment": "签发前收到的迟到退订：该热门长片与其 96 张点片票不再进入联映候选"
+  },
+  "mandatory_loss": {
+    "school": "school-west",
+    "recorded_at": 11900,
+    "effective": 11950,
+    "withdraw_id": "reel-sci-short",
+    "comment": "必看题材唯一可排拷贝被退订，联映回执只能待协调"
+  }
+}
